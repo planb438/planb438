@@ -13,7 +13,7 @@ fixed price, fixed scope, a 1-page report with your top 10 fixes, then I can imp
 | --- | --- |
 | [Kubernetes-CKS-Security-Labs](https://github.com/planb438/Kubernetes-CKS-Security-Labs) | 20+ CKS-level labs: Kyverno, Pod Security, NetworkPolicies, audit logs, encryption at rest, image signing, all through Argo CD |
 | [aws-k8s-lab](https://github.com/planb438/aws-k8s-lab) | Terraform + kubeadm cluster on AWS with hardening built in: IMDSv2, encrypted volumes, audit logging, secrets encryption |
-| [argocd-applications-homelab](https://github.com/planb438/argocd-applications-homelab) | GitOps platform running Odoo, ERPNext, Nextcloud, Dolibarr, Snipe-IT, WordPress and Wiki.js, with Prometheus/Grafana, Falco and Velero + MinIO backups |
+| [homelab](https://github.com/planb438/homelab) | My running platform: Terraform + Ansible build a 3-node kubeadm cluster on KVM; Argo CD GitOps deploys dev/stage/prod with Traefik, cert-manager, Sealed Secrets, Kyverno and NetworkPolicies. Lab copies of my live sites with logins and PostgreSQL. [Read the guide](https://github.com/planb438/homelab/blob/main/docs/lab-guide.md) |
 | [crime-platform](https://github.com/planb438/crime-platform) | Kubernetes-native data platform: Python ingestion, PostgreSQL, dashboards |
 | [system-administration-scripts](https://github.com/planb438/system-administration-scripts) | Python, Bash and SQL automation for Linux, AWS and PostgreSQL |
 
